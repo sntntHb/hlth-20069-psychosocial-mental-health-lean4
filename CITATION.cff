@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20069: Psychosocial Research Reach, Relapse Prevention, Implementation Voltage Drop, and NIMH Portfolio Optimality"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20069: HLTH-20069: Formal Population-Impact Theory of Psychosocial Research for Mental Health (Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20069-psychosocial-mental-health-lean4"
 doi: "10.5281/zenodo.25469147"
 license: MIT

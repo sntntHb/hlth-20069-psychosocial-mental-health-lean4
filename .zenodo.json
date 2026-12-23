@@ -1,0 +1,27 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20069: HLTH-20069: Formal Population-Impact Theory of Psychosocial Research for Mental Health (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20069</strong> (Bethany A. Teachman, Dean McKay, Deanna M. Barch, Mitchell J. Prinstein, Steven D. Hollon, and Dianne L. Chambless, <em>How psychosocial research can help the National Institute of Mental Health achieve its grand challenge to reduce the burden of mental illnesses and psychological disorders</em>, <em>American Psychologist</em>, 2019, DOI: 10.1037/amp0000361). It formalizes idealized mathematical structures related to <strong>HLTH-20069: Formal Population-Impact Theory of Psychosocial Research for Mental Health (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 5 main theorems are proved: (1) <code>population_impact_reach_efficacy_identity</code> (population impact reach efficacy identity) establishes <code>RB · EB &lt; RP · EP ↔ 0 &lt; RP · EP − RB · EB</code>; (2) <code>psychosocial_reach_witness</code> (psychosocial reach witness) establishes <code>mkQ 1 10 · mkQ 4 5 &lt; mkQ 3 5 · mkQ 1 2</code>; (3) <code>relapse_prevention_longrun_dominance</code> (relapse prevention longrun dominance) establishes <code>r1 / (a + r1) − r2 / (a + r2) = (a · (r1 − r2)) / ((a + r1) · (a + r2)) ∧ r2 / (a + r2) &lt; r1 / (a + r1)</code>; (4) <code>implementation_voltage_drop_bound</code> (implementation voltage drop bound) establishes <code>e · a · f · s &lt; e</code>; (5) <code>biomedical_psychosocial_sos_portfolio</code> (biomedical psychosocial sos portfolio) establishes <code>nimhBurden a b xB xP − ((a + b) · (a + b)) / B = ((a · xP − b · xB) · (a · xP − b · xB)) / (B · xB · xP) ∧ ((a + b) · (a + b)) / B ≤ nimhBurden a b xB xP</code>.</p><p>All proofs are machine-checked in <code>PsychosocialMentalHealthResolution.lean</code> (1,199 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20069-psychosocial-mental-health-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "psychosocial",
+    "mental",
+    "health"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1037/amp0000361",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
